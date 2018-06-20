@@ -1,0 +1,1 @@
+* [Album](https://github.com/emirkanacar/spotify_nodejs/wiki#album-details)
