@@ -6,7 +6,7 @@ First of have oauth token.
 
 Okey first of create app.js.
 
-`var spotify = require('./src/index');`
+`var spotify = require('spotifyapi_web_nodejs');`
 
 Set Access Token
 
