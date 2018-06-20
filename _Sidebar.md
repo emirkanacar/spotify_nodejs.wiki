@@ -1,2 +1,7 @@
 ## [Album](https://github.com/emirkanacar/spotify_nodejs/wiki#album-details)
 ## [Artist](https://github.com/emirkanacar/spotify_nodejs/wiki#artist-details)
+## [Browse](https://github.com/emirkanacar/spotify_nodejs/wiki#browse-details)
+## [Me](https://github.com/emirkanacar/spotify_nodejs/wiki#memyprofile-details)
+## [Player](https://github.com/emirkanacar/spotify_nodejs/wiki#player-details)
+## [Search](https://github.com/emirkanacar/spotify_nodejs/wiki#search)
+## [Track](https://github.com/emirkanacar/spotify_nodejs/wiki#track)
